@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 96" role="img" aria-label="G1 Towing and Transportation Ltd.">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;800&amp;display=swap');
+    .w{font-family:'Barlow Condensed','Arial Narrow',Arial,sans-serif;font-weight:800;letter-spacing:.5px}
+    .s{font-family:'Barlow Condensed','Arial Narrow',Arial,sans-serif;font-weight:600;letter-spacing:3.2px}
+  </style>
+  <defs>
+    <linearGradient id="g1amber" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFC93C"/><stop offset=".55" stop-color="#FFB000"/><stop offset="1" stop-color="#FF8A00"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(4 6) scale(1.3125)">
+    <path d="M32 2 L58 10.5 V33 C58 48 47 57.5 32 62 C17 57.5 6 48 6 33 V10.5 Z" fill="url(#g1amber)"/>
+    <path d="M32 6.6 L54 13.8 V33 C54 45.4 44.9 53.4 32 57.4 C19.1 53.4 10 45.4 10 33 V13.8 Z" fill="none" stroke="#0A0C0F" stroke-opacity=".28" stroke-width="1.1"/>
+    <path d="M33.6 25.2 A10 10 0 1 0 36.6 32 H28.4" fill="none" stroke="#0A0C0F" stroke-width="5.6"/>
+    <path d="M41.2 20.4 H47 V43.6 H41.2 V27.4 L38.2 29 V24.2 Z" fill="#0A0C0F"/>
+    <path d="M32 44.5 V48.6 A3.4 3.4 0 1 1 28.6 52" fill="none" stroke="#0A0C0F" stroke-width="2.2" stroke-linecap="round"/>
+  </g>
+  <text x="100" y="56" class="w" font-size="50" fill="#FFFFFF">G1 TOWING</text>
+  <text x="102" y="80" class="s" font-size="15" fill="#FFB000">&amp; TRANSPORTATION LTD.</text>
+</svg>
